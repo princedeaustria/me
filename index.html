@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Prince Cromwell de Austria, MSc | Senior Software Developer</title>
 <meta name="description" content="Senior Software Developer with over 17 years of experience in C#/.NET, Azure, SQL Server and CI/CD. Based in Calgary, Alberta.">
-<meta name="theme-color" content="#121a16">
+<meta name="theme-color" content="#0b1020">
 <script>(function(){document.documentElement.classList.add("js");try{var t=localStorage.getItem("theme");if(!t)t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";document.documentElement.setAttribute("data-theme",t)}catch(e){document.documentElement.setAttribute("data-theme","dark")}})();</script>
 <link rel="canonical" href="https://princedeaustria.github.io/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2307141c'/%3E%3Cpath d='M12 11l-5 5 5 5M20 11l5 5-5 5' fill='none' stroke='white' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
@@ -15,10 +15,10 @@
 <meta property="og:url" content="https://princedeaustria.github.io/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Inter:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--bg:#121a16;--bg2:#1a2620;--ink:#f1ece2;--mute:#a9b5a9;--line:rgba(241,236,226,.13);--accent:#e0915b;--accent2:#9bc58a;--grad:linear-gradient(90deg,#e0915b,#e8c06a);--glow:rgba(224,145,91,.30);--sky1:#2c3d31;--sky2:#17231c;--ridge:#0d1511;--dot:#f1ece230;--sun:rgba(240,170,100,.85);--hill1:#243629;--hill2:#1b2b21;--hill3:#121a16;--onaccent:#1a1a14}
-html[data-theme=light]{color-scheme:light;--bg:#f7f1e6;--bg2:#fffaf0;--ink:#2b2b22;--mute:#62675a;--line:rgba(43,43,34,.14);--accent:#b5532a;--accent2:#4f7a4a;--grad:linear-gradient(90deg,#b5532a,#c98a2b);--glow:rgba(245,170,100,.5);--sky1:#f6d6a8;--sky2:#f8ead3;--ridge:#8aa07c;--dot:#2b2b2230;--sun:rgba(250,190,100,.95);--hill1:#c3cfa6;--hill2:#9db38a;--hill3:#7f9b72;--onaccent:#ffffff}
+:root{color-scheme:dark;--bg:#0b1020;--bg2:#121a33;--ink:#e9eefc;--mute:#9aa6c8;--line:rgba(233,238,252,.13);--accent:#7be0b0;--accent2:#a78bfa;--grad:linear-gradient(90deg,#7be0b0,#a78bfa);--glow:rgba(123,224,176,.25);--sky1:#1b2a57;--sky2:#0f1733;--sun:rgba(167,139,250,.8);--hill1:#1d2a52;--hill2:#141d3c;--hill3:#0b1020;--onaccent:#0b1020;--ridge:#0d1511;--dot:#88888840;}
+html[data-theme=light]{color-scheme:light;--bg:#f3f5fb;--bg2:#ffffff;--ink:#1a2038;--mute:#5a6385;--line:rgba(26,32,56,.13);--accent:#0f8a63;--accent2:#6d4fd6;--grad:linear-gradient(90deg,#0f8a63,#6d4fd6);--glow:rgba(150,130,240,.35);--sky1:#d9def7;--sky2:#eef0fb;--sun:rgba(180,160,250,.8);--hill1:#bcc5ea;--hill2:#98a5da;--hill3:#7886c6;--onaccent:#ffffff;--ridge:#0d1511;--dot:#88888840;}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{transition:background .25s,color .25s;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;line-height:1.6}
@@ -36,7 +36,6 @@ header nav a:hover{color:var(--ink)}
 
 .hero{min-height:100vh;display:flex;align-items:center;padding:7rem clamp(1.25rem,4vw,3rem) 4rem;position:relative;overflow:hidden;
 background:radial-gradient(60rem 30rem at 70% 20%,var(--glow),transparent 60%),linear-gradient(180deg,var(--sky1) 0%,var(--sky2) 55%,var(--bg) 100%)}
-.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:38%;background:var(--ridge);clip-path:polygon(0 55%,18% 70%,38% 48%,52% 62%,70% 35%,86% 58%,100% 45%,100% 100%,0 100%);opacity:.9}
 .hero-inner{position:relative;z-index:1;max-width:60rem}
 .identity{font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;color:var(--accent)}
 .identity span{margin:0 .5rem;color:var(--mute)}
@@ -210,6 +209,24 @@ footer{background:linear-gradient(180deg,var(--bg2),var(--bg))}
 .copy{font:inherit;font-size:.85rem;margin-left:.75rem;padding:.35rem .9rem;border-radius:999px;border:1px solid var(--line);background:none;color:var(--mute);cursor:pointer;transition:.2s;vertical-align:middle}
 .copy:hover{border-color:var(--accent);color:var(--accent)}
 .rail a.active{background:var(--accent)}
+
+.display,.brand,h2,.stats dd,.rotator,.contact h2{font-family:Space Grotesk,system-ui,sans-serif;letter-spacing:-.025em}
+h1{font-weight:800;letter-spacing:-.035em}
+h2{font-weight:800}
+.rotator{font-weight:700}.rotator span{font-style:normal}
+.hill svg{animation:sway 14s ease-in-out infinite alternate}
+.hill.b svg{animation-duration:19s;animation-direction:alternate-reverse}
+.hill.c svg{animation-duration:11s}
+@keyframes sway{from{transform:translateX(-2.5%)}to{transform:translateX(2.5%)}}
+.project{border-top:3px solid var(--accent2);border-radius:22px}
+.project,.skills>div,.vol article{border-radius:22px}
+.toolbar i:nth-child(1){background:#ff8a73}.toolbar i:nth-child(2){background:#ffc27a}.toolbar i:nth-child(3){background:#7fd6c2}
+.heading::after{width:4rem;height:3px;border-radius:3px}
+.job:hover{border-left-color:var(--accent2);background:linear-gradient(90deg,color-mix(in srgb,var(--accent2) 10%,transparent),transparent)}
+.stats div{border-top:3px solid var(--accent2);padding-top:.9rem}
+.toolbar i:nth-child(1){background:var(--accent)}.toolbar i:nth-child(2){background:var(--accent2)}.toolbar i:nth-child(3){background:var(--mute)}
+h1,h2{font-weight:700}.rotator span{font-style:normal}
+@media(prefers-reduced-motion:reduce){.hill svg{animation:none}}
 @media(prefers-reduced-motion:reduce){.js .reveal{opacity:1;transform:none}.hero::before,.pulse,.cue{animation:none}.hill{transform:none!important}.progress{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
@@ -235,9 +252,9 @@ footer{background:linear-gradient(180deg,var(--bg2),var(--bg))}
 <button class="totop" id="totop" type="button" aria-label="Back to top">↑</button>
 <main id="main">
   <section class="hero" style="max-width:none;margin:0" aria-labelledby="hero-name">
-    <div class="hill a" data-depth="0.10" aria-hidden="true"><svg viewBox="0 0 1440 300" preserveAspectRatio="none"><path d="M0 170 C160 90 300 60 460 120 C620 180 740 70 920 60 C1100 50 1260 130 1440 90 V300 H0Z"/></svg></div>
-    <div class="hill b" data-depth="0.22" aria-hidden="true"><svg viewBox="0 0 1440 300" preserveAspectRatio="none"><path d="M0 150 C200 100 330 190 520 150 C720 105 860 40 1060 100 C1220 150 1340 110 1440 140 V300 H0Z"/></svg></div>
-    <div class="hill c" data-depth="0.36" aria-hidden="true"><svg viewBox="0 0 1440 300" preserveAspectRatio="none"><path d="M0 130 C240 70 380 160 600 130 C800 100 980 150 1160 90 C1290 50 1380 90 1440 80 V300 H0Z"/></svg></div>
+    <div class="hill a" data-depth="0.10" aria-hidden="true"><svg viewBox="0 0 1440 300" preserveAspectRatio="none"><path d="M0 172.2 L10 169.3 L20 166.2 L30 162.7 L40 159.0 L50 155.0 L60 150.8 L70 146.3 L80 141.7 L90 137.0 L100 132.1 L110 127.3 L120 122.6 L130 117.9 L140 113.5 L150 109.3 L160 105.5 L170 102.1 L180 99.2 L190 96.7 L200 94.8 L210 93.5 L220 92.8 L230 92.7 L240 93.1 L250 94.0 L260 95.4 L270 97.3 L280 99.5 L290 101.9 L300 104.6 L310 107.4 L320 110.1 L330 112.8 L340 115.4 L350 117.7 L360 119.6 L370 121.2 L380 122.4 L390 123.1 L400 123.3 L410 122.9 L420 122.0 L430 120.7 L440 118.8 L450 116.5 L460 113.8 L470 110.7 L480 107.3 L490 103.7 L500 99.9 L510 96.1 L520 92.2 L530 88.5 L540 84.8 L550 81.4 L560 78.3 L570 75.6 L580 73.2 L590 71.3 L600 69.8 L610 68.9 L620 68.5 L630 68.6 L640 69.2 L650 70.2 L660 71.8 L670 73.7 L680 76.0 L690 78.6 L700 81.5 L710 84.5 L720 87.6 L730 90.8 L740 93.9 L750 96.8 L760 99.6 L770 102.1 L780 104.3 L790 106.1 L800 107.5 L810 108.5 L820 109.1 L830 109.2 L840 108.8 L850 108.1 L860 106.9 L870 105.5 L880 103.7 L890 101.7 L900 99.6 L910 97.4 L920 95.2 L930 93.0 L940 91.0 L950 89.2 L960 87.7 L970 86.6 L980 85.8 L990 85.5 L1000 85.5 L1010 86.1 L1020 87.0 L1030 88.4 L1040 90.2 L1050 92.3 L1060 94.6 L1070 97.2 L1080 99.9 L1090 102.7 L1100 105.4 L1110 108.0 L1120 110.5 L1130 112.6 L1140 114.5 L1150 116.0 L1160 117.1 L1170 117.7 L1180 117.9 L1190 117.6 L1200 117.0 L1210 115.9 L1220 114.5 L1230 112.9 L1240 111.1 L1250 109.3 L1260 107.4 L1270 105.6 L1280 104.0 L1290 102.7 L1300 101.7 L1310 101.2 L1320 101.1 L1330 101.5 L1340 102.5 L1350 104.0 L1360 106.1 L1370 108.7 L1380 111.7 L1390 115.2 L1400 119.1 L1410 123.2 L1420 127.6 L1430 132.2 L1440 136.8 L1450 141.4 V300 H0Z"/></svg></div>
+    <div class="hill b" data-depth="0.22" aria-hidden="true"><svg viewBox="0 0 1440 300" preserveAspectRatio="none"><path d="M0 154.3 L10 151.1 L20 148.1 L30 145.3 L40 142.9 L50 140.8 L60 139.1 L70 137.9 L80 137.1 L90 136.8 L100 136.9 L110 137.4 L120 138.2 L130 139.3 L140 140.6 L150 142.1 L160 143.6 L170 145.1 L180 146.5 L190 147.7 L200 148.7 L210 149.4 L220 149.8 L230 149.8 L240 149.5 L250 148.7 L260 147.5 L270 146.0 L280 144.2 L290 142.0 L300 139.6 L310 137.0 L320 134.3 L330 131.4 L340 128.6 L350 125.9 L360 123.2 L370 120.7 L380 118.5 L390 116.5 L400 114.8 L410 113.5 L420 112.5 L430 111.9 L440 111.6 L450 111.8 L460 112.2 L470 113.0 L480 114.1 L490 115.4 L500 116.9 L510 118.6 L520 120.4 L530 122.2 L540 124.0 L550 125.7 L560 127.3 L570 128.8 L580 130.0 L590 131.0 L600 131.8 L610 132.2 L620 132.4 L630 132.2 L640 131.7 L650 131.0 L660 129.9 L670 128.7 L680 127.2 L690 125.5 L700 123.6 L710 121.7 L720 119.7 L730 117.8 L740 115.8 L750 114.0 L760 112.3 L770 110.7 L780 109.4 L790 108.3 L800 107.4 L810 106.9 L820 106.6 L830 106.6 L840 106.9 L850 107.4 L860 108.3 L870 109.3 L880 110.6 L890 112.0 L900 113.5 L910 115.2 L920 116.9 L930 118.6 L940 120.2 L950 121.8 L960 123.3 L970 124.6 L980 125.8 L990 126.7 L1000 127.4 L1010 127.9 L1020 128.1 L1030 128.0 L1040 127.8 L1050 127.3 L1060 126.6 L1070 125.8 L1080 124.8 L1090 123.7 L1100 122.5 L1110 121.3 L1120 120.1 L1130 119.0 L1140 118.1 L1150 117.2 L1160 116.6 L1170 116.2 L1180 116.0 L1190 116.2 L1200 116.6 L1210 117.3 L1220 118.4 L1230 119.8 L1240 121.5 L1250 123.5 L1260 125.8 L1270 128.3 L1280 131.1 L1290 134.1 L1300 137.2 L1310 140.5 L1320 143.9 L1330 147.3 L1340 150.8 L1350 154.3 L1360 157.7 L1370 161.1 L1380 164.3 L1390 167.5 L1400 170.5 L1410 173.4 L1420 176.1 L1430 178.7 L1440 181.0 L1450 183.2 V300 H0Z"/></svg></div>
+    <div class="hill c" data-depth="0.36" aria-hidden="true"><svg viewBox="0 0 1440 300" preserveAspectRatio="none"><path d="M0 205.9 L10 204.8 L20 203.6 L30 202.4 L40 201.1 L50 199.6 L60 198.2 L70 196.6 L80 195.0 L90 193.3 L100 191.5 L110 189.7 L120 187.9 L130 186.0 L140 184.1 L150 182.2 L160 180.4 L170 178.5 L180 176.8 L190 175.0 L200 173.4 L210 171.8 L220 170.3 L230 169.0 L240 167.8 L250 166.7 L260 165.8 L270 165.0 L280 164.4 L290 163.9 L300 163.6 L310 163.5 L320 163.5 L330 163.6 L340 163.9 L350 164.3 L360 164.9 L370 165.5 L380 166.2 L390 167.0 L400 167.8 L410 168.7 L420 169.5 L430 170.4 L440 171.2 L450 172.0 L460 172.7 L470 173.3 L480 173.8 L490 174.2 L500 174.5 L510 174.7 L520 174.7 L530 174.6 L540 174.4 L550 174.1 L560 173.6 L570 173.0 L580 172.3 L590 171.5 L600 170.6 L610 169.6 L620 168.6 L630 167.5 L640 166.4 L650 165.3 L660 164.3 L670 163.2 L680 162.2 L690 161.3 L700 160.5 L710 159.8 L720 159.1 L730 158.6 L740 158.2 L750 158.0 L760 157.8 L770 157.8 L780 158.0 L790 158.2 L800 158.6 L810 159.1 L820 159.7 L830 160.4 L840 161.2 L850 162.0 L860 162.8 L870 163.7 L880 164.6 L890 165.5 L900 166.3 L910 167.1 L920 167.8 L930 168.5 L940 169.0 L950 169.5 L960 169.9 L970 170.1 L980 170.2 L990 170.3 L1000 170.2 L1010 170.0 L1020 169.7 L1030 169.3 L1040 168.9 L1050 168.4 L1060 167.8 L1070 167.2 L1080 166.7 L1090 166.1 L1100 165.6 L1110 165.1 L1120 164.6 L1130 164.3 L1140 164.1 L1150 164.0 L1160 164.0 L1170 164.1 L1180 164.4 L1190 164.9 L1200 165.5 L1210 166.2 L1220 167.2 L1230 168.2 L1240 169.4 L1250 170.8 L1260 172.2 L1270 173.8 L1280 175.5 L1290 177.2 L1300 179.0 L1310 180.9 L1320 182.7 L1330 184.7 L1340 186.6 L1350 188.5 L1360 190.3 L1370 192.1 L1380 193.9 L1390 195.6 L1400 197.3 L1410 198.9 L1420 200.4 L1430 201.8 L1440 203.1 L1450 204.3 V300 H0Z"/></svg></div>
     <div class="hero-inner">
       <p class="badge"><span class="pulse" aria-hidden="true"></span>Open to senior software development roles · Calgary, AB</p>
       <p class="identity">Builder <span>/</span> Mentor <span>/</span> Problem Solver</p>
