@@ -6,6 +6,7 @@
 <title>Prince Cromwell de Austria, MSc | Senior Software Developer</title>
 <meta name="description" content="Senior Software Developer with over 17 years of experience in C#/.NET, Azure, SQL Server and CI/CD. Based in Calgary, Alberta.">
 <meta name="theme-color" content="#07141c">
+<script>(function(){try{var t=localStorage.getItem("theme");if(!t)t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";document.documentElement.setAttribute("data-theme",t)}catch(e){document.documentElement.setAttribute("data-theme","dark")}})();</script>
 <link rel="canonical" href="https://princedeaustria.github.io/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2307141c'/%3E%3Cpath d='M12 11l-5 5 5 5M20 11l5 5-5 5' fill='none' stroke='white' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <meta property="og:type" content="website">
@@ -16,10 +17,11 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#07141c;--bg2:#0b1d29;--ink:#e8eef2;--mute:#93a4b0;--line:rgba(255,255,255,.12);--accent:#e8a87c}
+:root{color-scheme:dark;--bg:#07141c;--bg2:#0b1d29;--ink:#e8eef2;--mute:#93a4b0;--line:rgba(255,255,255,.12);--accent:#e8a87c;--glow:rgba(232,168,124,.18);--sky1:#0f2b3a;--sky2:#0a1a24;--ridge:#0a1117;--dot:#ffffff30}
+html[data-theme=light]{color-scheme:light;--bg:#f6f3ee;--bg2:#ffffff;--ink:#10202b;--mute:#566772;--line:rgba(16,32,43,.14);--accent:#b4531f;--glow:rgba(255,190,120,.45);--sky1:#cfe3ee;--sky2:#e9eef0;--ridge:#9fb0b9;--dot:#10202b30}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;line-height:1.6}
+body{transition:background .25s,color .25s;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;line-height:1.6}
 a{color:inherit;text-decoration:none}
 .skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:#fff;color:#000;padding:.5rem 1rem;z-index:100}
 :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
@@ -33,8 +35,8 @@ header nav a:hover{color:var(--ink)}
 @media(max-width:640px){header nav{gap:1rem;font-size:.8rem}.rule{display:none}header{justify-content:space-between}}
 
 .hero{min-height:100vh;display:flex;align-items:center;padding:7rem clamp(1.25rem,4vw,3rem) 4rem;position:relative;overflow:hidden;
-background:radial-gradient(60rem 30rem at 70% 20%,rgba(232,168,124,.18),transparent 60%),linear-gradient(180deg,#0f2b3a 0%,#0a1a24 55%,var(--bg) 100%)}
-.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:38%;background:#0a1117;clip-path:polygon(0 55%,18% 70%,38% 48%,52% 62%,70% 35%,86% 58%,100% 45%,100% 100%,0 100%);opacity:.9}
+background:radial-gradient(60rem 30rem at 70% 20%,var(--glow),transparent 60%),linear-gradient(180deg,var(--sky1) 0%,var(--sky2) 55%,var(--bg) 100%)}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:38%;background:var(--ridge);clip-path:polygon(0 55%,18% 70%,38% 48%,52% 62%,70% 35%,86% 58%,100% 45%,100% 100%,0 100%);opacity:.9}
 .hero-inner{position:relative;z-index:1;max-width:60rem}
 .identity{font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;color:var(--accent)}
 .identity span{margin:0 .5rem;color:var(--mute)}
@@ -55,7 +57,7 @@ h2{font-family:Syncopate,sans-serif;font-weight:700;text-transform:uppercase;fon
 .projects{display:grid;gap:2rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr))}
 .project{background:var(--bg2);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
 .toolbar{display:flex;align-items:center;gap:.4rem;padding:.7rem 1rem;border-bottom:1px solid var(--line);font-size:.75rem;color:var(--mute)}
-.toolbar i{width:9px;height:9px;border-radius:50%;background:#ffffff30}
+.toolbar i{width:9px;height:9px;border-radius:50%;background:var(--dot)}
 .toolbar span{margin-left:auto}
 .details{padding:1.5rem;display:flex;flex-direction:column;gap:.6rem;flex:1}
 .details h3{font-size:1.25rem}
@@ -113,6 +115,8 @@ footer{border-top:1px solid var(--line);background:var(--bg2)}
 .bottom{max-width:72rem;margin:0 auto;padding:1.5rem clamp(1.25rem,4vw,3rem);display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;color:var(--mute);font-size:.85rem;border-top:1px solid var(--line)}
 .bottom a:hover{color:var(--ink)}
 .bottom .s{display:flex;gap:1.25rem}
+.theme{background:none;border:1px solid var(--line);color:var(--ink);width:2.4rem;height:2.4rem;border-radius:50%;cursor:pointer;font-size:1.05rem;line-height:1;display:grid;place-items:center}
+.theme:hover{border-color:var(--accent);color:var(--accent)}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
@@ -129,6 +133,7 @@ footer{border-top:1px solid var(--line);background:var(--bg2)}
     <a href="#experience">Experience</a>
     <a href="#contact">Contact</a>
   </nav>
+  <button class="theme" id="theme" type="button" aria-label="Switch to light mode"></button>
 </header>
 
 <main id="main">
@@ -357,5 +362,22 @@ footer{border-top:1px solid var(--line);background:var(--bg2)}
     <a href="#top">Back to top ↑</a>
   </div>
 </footer>
+<script>
+(function(){
+  var root=document.documentElement,btn=document.getElementById('theme');
+  function paint(){
+    var light=root.getAttribute('data-theme')==='light';
+    btn.textContent=light?'\u263E':'\u2600';
+    btn.setAttribute('aria-label',light?'Switch to dark mode':'Switch to light mode');
+  }
+  btn.addEventListener('click',function(){
+    var next=root.getAttribute('data-theme')==='light'?'dark':'light';
+    root.setAttribute('data-theme',next);
+    try{localStorage.setItem('theme',next)}catch(e){}
+    paint();
+  });
+  paint();
+})();
+</script>
 </body>
 </html>
