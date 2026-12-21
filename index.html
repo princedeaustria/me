@@ -32,7 +32,7 @@ header{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:c
 .rule{flex:1;height:1px;background:var(--line)}
 header nav{display:flex;gap:1.75rem;font-size:.9rem;color:var(--mute)}
 header nav a:hover{color:var(--ink)}
-@media(max-width:640px){header nav{gap:1rem;font-size:.8rem}.rule{display:none}header{justify-content:space-between}}
+@media(max-width:640px){header{gap:.75rem;justify-content:space-between}header nav{gap:.85rem;font-size:.8rem;margin-left:auto}.rule{display:none}.brand{flex:none}}
 
 .hero{min-height:100vh;display:flex;align-items:center;padding:7rem clamp(1.25rem,4vw,3rem) 4rem;position:relative;overflow:hidden;
 background:radial-gradient(60rem 30rem at 70% 20%,var(--glow),transparent 60%),linear-gradient(180deg,var(--sky1) 0%,var(--sky2) 55%,var(--bg) 100%)}
@@ -115,7 +115,7 @@ footer{border-top:1px solid var(--line);background:var(--bg2)}
 .bottom{max-width:72rem;margin:0 auto;padding:1.5rem clamp(1.25rem,4vw,3rem);display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;color:var(--mute);font-size:.85rem;border-top:1px solid var(--line)}
 .bottom a:hover{color:var(--ink)}
 .bottom .s{display:flex;gap:1.25rem}
-.theme{background:none;border:1px solid var(--line);color:var(--ink);width:2.4rem;height:2.4rem;border-radius:50%;cursor:pointer;font-size:1.05rem;line-height:1;display:grid;place-items:center}
+.theme{flex:0 0 2.4rem;width:2.4rem;min-width:2.4rem;height:2.4rem;aspect-ratio:1/1;padding:0;background:none;border:1px solid var(--line);color:var(--ink);border-radius:50%;cursor:pointer;font-size:1.05rem;line-height:1;display:grid;place-items:center;-webkit-appearance:none;appearance:none}
 .theme:hover{border-color:var(--accent);color:var(--accent)}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
