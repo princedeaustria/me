@@ -2,7 +2,7 @@
 
 A simple, single-page personal portfolio for a Senior Software Developer based in Calgary, Alberta. Built with plain HTML and CSS, with no frameworks, build step or JavaScript.
 
-**Live site:** https://princedeaustria.github.io/
+**Live site:** https://princedeaustria.github.io/me
 
 ## Repository description
 
