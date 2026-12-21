@@ -29,25 +29,6 @@ The site presents projects, experience, skills, education and volunteering in on
 - Google Fonts (Syncopate, Inter)
 - Zero JavaScript and no dependencies
 
-## Run locally
-
-```bash
-git clone https://github.com/princedeaustria/princedeaustria.github.io.git
-cd princedeaustria.github.io
-```
-
-Open `index.html` in your browser. Optionally, serve it locally:
-
-```bash
-python -m http.server 8000
-```
-
-Then visit http://localhost:8000.
-
-## Deploy
-
-The site is hosted with GitHub Pages. Push to the default branch, then enable Pages under **Settings > Pages**.
-
 ## Project structure
 
 ```
